@@ -2,10 +2,19 @@
 ## Wireframe Design 
 | Task name | description | due by | assigned to | status |
 | --- | --- | --- | --- | --- |
-| 1 | Your team’s three scenarios and task flows for UC2 and three scenarios and task flows for UC7 under a # Task Flows heading | 2/6/23 | esjun & pgpajers | In-progress
-| 2 | Your team’s annotated wireframes for UC2 and UC7 under a # Wireframes heading | 2/6/23 | esjun & pgpajers| In-progress
-| 3 | Your team’s written design explanation for UC2 and UC7 under a # Design Explanation heading | 2/6/23 | esjun & pgpajers | In-progress
-| 4 | Any assumptions that you made about UC2 or UC7 under a # Requirements Assumptions heading | 2/6/23 | esjun & pgpajers | In-progress
+| Wireframe Design 1 | Your team’s three scenarios and task flows for UC2 and three scenarios and task flows for UC7 under a # Task Flows heading | 2/6/23 | esjun & pgpajers | In-progress
+| Wireframe Design 2 | Your team’s annotated wireframes for UC2 and UC7 under a # Wireframes heading | 2/6/23 | esjun & pgpajers| In-progress
+| Wireframe Design 3 | Your team’s written design explanation for UC2 and UC7 under a # Design Explanation heading | 2/6/23 | esjun & pgpajers | In-progress
+| Wireframe Design 4 | Any assumptions that you made about UC2 or UC7 under a # Requirements Assumptions heading | 2/6/23 | esjun & pgpajers | In-progress
+
+## HTML pages
+| Task name | description | due by | assigned to | status |
+| --- | --- | --- | --- | --- |
+| HTML pages 1 | Create a branch for HTML page creation | 2/6/23 | esjun & pgpajers | In-progress
+| HTML pages 2 | Create HTML pages for UC2 and UC7 in the src/main/resources/templates/ folder | 2/6/23 | esjun & pgpajers | In-progress
+| HTML pages 3 | Link the new pages into the main page index.html | 2/6/23 | esjun & pgpajers | In-progress
+| HTML pages 4 | Add new methods to MappingController.java | 2/6/23 | esjun & pgpajers | In-progress
+| HTML pages 5 | PR finished pages to development and main branches and ensure no regression in current functionality | 2/6/23 | esjun & pgpajers | In-progress
 
 # Milestone 3 tasks [Individual](https://pages.github.ncsu.edu/engr-csc326-staff/326-course-page/onboarding/frontend-design-workshop.html#activity-independent):
 (All individual work will happen on the wiki page of team members individual page)
