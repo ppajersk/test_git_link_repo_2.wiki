@@ -2,18 +2,18 @@
 ## Wireframe Design 
 | Task name | description | due by | assigned to | status |
 | --- | --- | --- | --- | --- |
-| Static Design | Your team’s three scenarios and task flows for UC2 and three scenarios and task flows for UC7 under a # Task Flows heading | 1/30/23 | esjun & pgpajers | In-progress
-| End Point Design | Your team’s annotated wireframes for UC2 and UC7 under a # Wireframes heading | 1/30/23 | esjun & pgpajers| In-progress
-| Dynamic Design | Your team’s written design explanation for UC2 and UC7 under a # Design Explanation heading | 1/30/23 | esjun & pgpajers | In-progress
-| Dynamic Design | Any assumptions that you made about UC2 or UC7 under a # Requirements Assumptions heading | 1/30/23 | esjun & pgpajers | In-progress
+| 1 | Your team’s three scenarios and task flows for UC2 and three scenarios and task flows for UC7 under a # Task Flows heading | 2/6/23 | esjun & pgpajers | In-progress
+| 2 | Your team’s annotated wireframes for UC2 and UC7 under a # Wireframes heading | 2/6/23 | esjun & pgpajers| In-progress
+| 3 | Your team’s written design explanation for UC2 and UC7 under a # Design Explanation heading | 2/6/23 | esjun & pgpajers | In-progress
+| 4 | Any assumptions that you made about UC2 or UC7 under a # Requirements Assumptions heading | 2/6/23 | esjun & pgpajers | In-progress
 
 # Milestone 3 tasks [Individual](https://pages.github.ncsu.edu/engr-csc326-staff/326-course-page/onboarding/frontend-design-workshop.html#activity-independent):
 (All individual work will happen on the wiki page of team members individual page)
 | Task name | description | due by | status esjun | status pgpajers
 | --- | --- | --- | --- | --- |
-| Static Design | Create a Static design wiki page | 2/1/23 | DONE | In-progress
-| End Point Design | Create a End point design wiki page | 2/1/23 | DONE| In-progress
-| Dynamic Design | Create a Dynamic design wiki page | 2/1/23 | DONE| In-progress
+| Static Design | Create a Static design wiki page | 2/8/23 | In-progress | In-progress
+| End Point Design | Create a End point design wiki page | 2/8/23 | In-progress | In-progress
+| Dynamic Design | Create a Dynamic design wiki page | 2/8/23 | In-progress | In-progress
 
     
 **Individual Tasks: Make sure to:**
