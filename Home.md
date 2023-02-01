@@ -2,9 +2,10 @@
 ## Wireframe Design 
 | Task name | description | due by | assigned to | status |
 | --- | --- | --- | --- | --- |
-| Static Design | Your team’s three scenarios and task flows for UC2 and three scenarios and task flows for UC7 under a # Task Flows heading | 1/30/23 | esjun & pgpajers | DONE
-| End Point Design | Create wiki page detailing the REST API | 1/30/23 | pgpajers | DONE
-| Dynamic Design | Create the sequence diagram | 1/30/23 | esjun | DONE
+| Static Design | Your team’s three scenarios and task flows for UC2 and three scenarios and task flows for UC7 under a # Task Flows heading | 1/30/23 | esjun & pgpajers | In-progress
+| End Point Design | Your team’s annotated wireframes for UC2 and UC7 under a # Wireframes heading | 1/30/23 | esjun & pgpajers| In-progress
+| Dynamic Design | Your team’s written design explanation for UC2 and UC7 under a # Design Explanation heading | 1/30/23 | esjun & pgpajers | In-progress
+| Dynamic Design | Any assumptions that you made about UC2 or UC7 under a # Requirements Assumptions heading | 1/30/23 | esjun & pgpajers | In-progress
 
 # Milestone 3 tasks [Individual](https://pages.github.ncsu.edu/engr-csc326-staff/326-course-page/onboarding/frontend-design-workshop.html#activity-independent):
 (All individual work will happen on the wiki page of team members individual page)
